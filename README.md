@@ -1,4 +1,4 @@
-# PrajAvi — Developer Portfolio
+# Prajavi — Developer Portfolio
 
 Personal developer portfolio built with **Next.js (App Router)**, **TypeScript**, and **Geist** typography, featuring section-based UI components, motion and scroll/cursor interactions, structured profile/project data, and SEO support (`robots.ts` and `sitemap.ts`).
 
